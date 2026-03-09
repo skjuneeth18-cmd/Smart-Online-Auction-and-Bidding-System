@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Online Auction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div class="login-page" id="loginPage">
+    <div class="glass-card">
+        <h2>Welcome Back 👋</h2>
+        <p class="subtitle">Login to continue bidding</p>
+
+        <input type="text" id="loginUser" placeholder="Username">
+        <input type="password" id="loginPass" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+    </div>
+</div>
+
+<!-- AUCTION PAGE -->
+<div class="auction-page" id="auctionPage">
+    <nav>
+        <h2>Smart Auction</h2>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </nav>
+
+    <div class="auction-card">
+        <h3>Gaming Laptop</h3>
+        <p class="base">Base Price: $500</p>
+
+        <div class="bid-display">
+            <h1>$<span id="highestBid">500</span></h1>
+            <p>Highest Bid</p>
+        </div>
+
+        <div class="timer">
+            ⏳ <span id="timeLeft">60</span> Seconds Left
+        </div>
+
+        <input type="number" id="bidAmount" placeholder="Enter your bid">
+        <button class="bid-btn" onclick="placeBid()">Place Bid</button>
+
+        <div class="history">
+            <h4>Bid History</h4>
+            <div id="bidHistory"></div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
